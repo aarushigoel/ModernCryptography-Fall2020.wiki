@@ -1,0 +1,39 @@
+All homeworks will be uploaded here on the respective release dates and must are submitted via [Gradescope](https://www.gradescope.com/) by the due date.
+
+**Homework 1**
+* Release Date: September 7; 2020
+* Due Date: September 13; 2020
+
+**Homework 2** 
+* Release Date: September 14; 2020
+* Due Date: September 20; 2020
+
+**Homework 3**
+* Release Date: September 21; 2020
+* Due Date: September 27; 2020
+
+**Homework 4**
+* Release Date: September 28; 2020
+* Due Date: October 4; 2020
+
+**Homework 5**
+* Release Date: October 5; 2020
+* Due Date: October 11; 2020
+
+**Midterm**
+* Due on October 19; 2020
+
+**Homework 6**
+* Release Date: October 26; 2020
+* Due Date: November 1; 2020
+
+**Homework 7**
+* Release Date: November 2; 2020
+* Due Date: November 8; 2020
+
+**Homework 8**
+* Release Date: November 9; 2020
+* Due Date: November 15; 2020
+
+**Final**
+* TBA
