@@ -9,7 +9,7 @@ This course is adapted from [A Course in Cryptography](https://www.cs.cornell.ed
 
 **Grading:** 45% Homework, 20% Midterm, 20% Final, 5% Class participation
 
-**Homeworks:** [Gradescope](https://www.gradescope.com/) (Entry Code: **M5EVWN**)
+**Homeworks:** Submit via [Gradescope](https://www.gradescope.com/) (Entry Code: **M5EVWN**)
 
 **TA:** Aarushi Goel (agoel10 [AT] jhu [dot] edu) 
 * Office Hours: 
