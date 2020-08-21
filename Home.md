@@ -16,3 +16,8 @@ This course is adapted from [A Course in Cryptography](https://www.cs.cornell.ed
 
 **CA:**
 * CA Office Hours: 
+
+## Course Syllabus and Homeworks
+* [Course syllabus](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Course-Syllabus) page (includes lecture slides and additional reading material).
+* [Homeworks and Exams](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Homeworks-and-Exams) page (contains the due dates of all homeworks and exams).
+* Other Useful [Resources](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Other-Resources). 
