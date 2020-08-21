@@ -1,4 +1,4 @@
-Dates and topics are subject to change. Lecture Notes/Slides and additional reading material will be updated here on a regular basis.  
+Dates and topics are subject to change. Lecture Slides and additional reading material will be updated here on a regular basis.  
 
 Date | Topic | Additional Notes
 ------------ | ------------- | -------------
