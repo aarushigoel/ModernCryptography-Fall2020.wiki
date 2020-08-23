@@ -1,30 +1,30 @@
 Dates and topics are subject to change. Lecture Slides and additional reading material will be updated here on a regular basis.  
 
-Date | Topic | Additional Notes
------------- | ------------- | -------------
-Aug 31 | Introduction and a Refresh of Prereqs (Slides) | 
-Sep 2 | | 
-Sep 7 | | 
-Sep 9 | | 
-Sep 14 | | 
-Sep 16 | | 
-Sep 21 | | 
-Sep 23 | | 
-Sep 28 | |
-Sep 30 | |  
-Oct 5 | | 
-Oct 7 | | 
-Oct 12 | | 
-Oct 14 | | 
-Oct 19 | Midterm | 
-Oct 21 | | 
-Oct 26 | | 
-Oct 28 | | 
-Nov 2 | | 
-Nov 4 | | 
-Nov 9 | | 
-Nov 11 | | 
-Nov 16 | |
-Nov 18 | |
-Nov 30 | |
-Dec 2 | |   
+Date | Topic | Lecture Slides | Additional Notes
+------------ | ------------- | ------------- | -------------
+Aug 31 | Introduction and a Refresh of Prereqs |  |
+Sep 2 | One-time Pad and Basics of Provable Security I |  |
+Sep 7 | Basics of Provable Security II |  |
+Sep 9 | Computational Security |  | 
+Sep 14 | One-Way Functions I |  | 
+Sep 16 | One-Way Functions II |  | 
+Sep 21 | Hardcore Predicates |  | 
+Sep 23 | Indistinguishability |  | 
+Sep 28 | Pseudorandom Generators I |  |
+Sep 30 | Pseudorandom Generators II and Pseudorandom Functions I |  |  
+Oct 5 | Pseudorandom Functions II |  | 
+Oct 7 | Secret Key Encryption |  | 
+Oct 12 | Public Key Encryption I |  | 
+Oct 14 | Key Exchange and Public Key Encryption II |  | 
+Oct 19 | Midterm |  | 
+Oct 21 | Authentication I |  | 
+Oct 26 | Authentication II |  | 
+Oct 28 | Zero Knowledge I |  | 
+Nov 2 | Zero Knowledge II |  | 
+Nov 4 | Zero Knowledge III |  | 
+Nov 9 | Zero Knowledge IV |  | 
+Nov 11 | CCA or MPC |  | 
+Nov 16 | CCA or MPC |  |
+Nov 18 | Advanced Class I |  |
+Nov 30 | Advanced Class II |  |
+Dec 2 | Advanced Class III |  |   
