@@ -16,15 +16,15 @@ Oct 5 | Pseudorandom Functions II |  |
 Oct 7 | Secret Key Encryption |  | 
 Oct 12 | Public Key Encryption I |  | 
 Oct 14 | Key Exchange and Public Key Encryption II |  | 
-Oct 19 | Midterm |  | 
-Oct 21 | Authentication I |  | 
-Oct 26 | Authentication II |  | 
-Oct 28 | Zero Knowledge I |  | 
-Nov 2 | Zero Knowledge II |  | 
-Nov 4 | Zero Knowledge III |  | 
-Nov 9 | Zero Knowledge IV |  | 
-Nov 11 | CCA or MPC |  | 
-Nov 16 | CCA or MPC |  |
+Oct 19 | Midterm/Buffer Class |  | 
+Oct 21 | Midterm/Buffer Class |  | 
+Oct 26 | Authentication I |  | 
+Oct 28 | Authentication II|  | 
+Nov 2 | Authentication III|  | 
+Nov 4 | Zero Knowledge I |  | 
+Nov 9 | Zero Knowledge II |  | 
+Nov 11 | Zero Knowledge III |  | 
+Nov 16 | Zero Knowledge IV |  |
 Nov 18 | Advanced Class I |  |
 Nov 30 | Advanced Class II |  |
 Dec 2 | Advanced Class III |  |   
