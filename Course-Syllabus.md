@@ -25,6 +25,6 @@ Nov 4 | Zero Knowledge I |  |
 Nov 9 | Zero Knowledge II |  | 
 Nov 11 | Zero Knowledge III |  | 
 Nov 16 | Zero Knowledge IV |  |
-Nov 18 | Advanced Class I |  |
-Nov 30 | Advanced Class II |  |
-Dec 2 | Advanced Class III |  |   
+Nov 18 | Advanced Class I-Quantum Cryptography |  |
+Nov 30 | Advanced Class II-Differential Privacy |  |
+Dec 2 | Advanced Class III-Secure Machine Learning|  |   
