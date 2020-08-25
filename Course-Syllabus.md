@@ -20,11 +20,11 @@ Oct 19 | Midterm/Buffer Class |  |
 Oct 21 | Midterm/Buffer Class |  | 
 Oct 26 | Authentication I |  | 
 Oct 28 | Authentication II|  | 
-Nov 2 | Authentication III|  | 
 Nov 4 | Zero Knowledge I |  | 
 Nov 9 | Zero Knowledge II |  | 
 Nov 11 | Zero Knowledge III |  | 
-Nov 16 | Zero Knowledge IV |  |
+Nov 16 | Secure Computation I |  |
+Nov 16 | Secure Computation II |  |
 Nov 18 | Advanced Class I-Quantum Cryptography |  |
 Nov 30 | Advanced Class II-Differential Privacy |  |
 Dec 2 | Advanced Class III-Secure Machine Learning|  |   
