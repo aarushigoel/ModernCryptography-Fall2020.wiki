@@ -7,7 +7,7 @@ The class will focus on rigorous proofs and require mathematical maturity. There
 Some parts of this course are adapted from [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and Abhi Shelat and [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek. 
 
 ## Overview:
-**Instructor:** Abhishek Jain (abhishek [AT] cs [dot] jhu [dot] edu )
+**Instructor:** Abhishek Jain (abhishek [AT] cs [dot] jhu [dot] edu)
 * Lectures: 1:30 pm - 2:45 pm, Monday and Wednesday
 * Office Hours: 11am - 12pm, Tuesday
 
