@@ -1,12 +1,11 @@
 # CS 601.642/442: Modern Cryptography (Fall 2020)
 
+## Overview:
 Modern Cryptography includes seemingly paradoxical notions such as communicating privately without a shared secret, proving things without leaking knowledge, and computing on encrypted data. In this challenging but rewarding course we will start from the basics of private and public key cryptography and go all the way up to advanced notions such as zero-knowledge proofs and secure computation. Time permitting, we also cover emerging topics such as quantum cryptography, differential privacy and secure machine-learning. 
 
-The class will focus on rigorous proofs and require mathematical maturity. There is no required textbook; the course material will consist of lecture slides. See also scribes from a previous version of this course (ADD) as well as links to useful reading material below.
+The class will focus on rigorous proofs and require mathematical maturity. 
 
-Some parts of this course are adapted from [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and Abhi Shelat and [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek. 
-
-## Overview:
+## Administrative:
 **Instructor:** Abhishek Jain (abhishek [AT] cs [dot] jhu [dot] edu)
 * Lectures: 1:30 pm - 2:45 pm, Monday and Wednesday
 * Office Hours: 11am - 12pm, Tuesday
@@ -21,6 +20,11 @@ Some parts of this course are adapted from [A Course in Cryptography](https://ww
 * Office Hours: 
 
 **CA:** Matthew Lombardo (mlombar7 [AT] jhu [dot] edu)
+
+## Texts
+There is no required textbook; the course material will consist of lecture slides. See also scribes from a previous version of this course (ADD) as well as links to useful reading material below.
+
+Some parts of this course are adapted from [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and Abhi Shelat and [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek. 
 
 ## Course Syllabus and Homeworks
 * [Course syllabus](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Course-Syllabus) page (includes lecture slides and additional reading material).
