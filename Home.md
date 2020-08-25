@@ -21,12 +21,14 @@ The class will focus on rigorous proofs and require mathematical maturity.
 
 **CA:** Matthew Lombardo (mlombar7 [AT] jhu [dot] edu)
 
-## Texts
-There is no required textbook; the course material will consist of lecture slides. See also scribes from a previous version of this course (ADD) as well as links to useful reading material below.
+## Text
+There is no required textbook; the course material will consist of lecture slides. See also scribes from a previous version of this course as well as links to useful reading material below.
+
+* Scribes (ADD)
+* Useful [Resources](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Other-Resources).
 
 Some parts of this course are adapted from [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and Abhi Shelat and [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek. 
 
 ## Course Syllabus and Homeworks
 * [Course syllabus](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Course-Syllabus) page (includes lecture slides and additional reading material).
 * [Homeworks and Exams](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Homeworks-and-Exams) page (contains the due dates of all homeworks and exams).
-* Other Useful [Resources](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Other-Resources). 
