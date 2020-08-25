@@ -22,7 +22,7 @@ The class will focus on rigorous proofs and require mathematical maturity.
 **CA:** Matthew Lombardo (mlombar7 [AT] jhu [dot] edu)
 
 ## Text
-There is no required textbook; the course material will consist of lecture slides. See also scribes from a previous version of this course as well as links to useful reading material below.
+There is no required textbook; the course material will consist of lecture slides. See also scribes from a previous version of this course as well as other resources below.
 
 * Scribes (ADD)
 * Useful [Resources](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Other-Resources).
