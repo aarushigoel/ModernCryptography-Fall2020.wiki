@@ -20,8 +20,7 @@ Some parts of this course are adapted from [A Course in Cryptography](https://ww
 **TA:** Aarushi Goel (agoel10 [AT] jhu [dot] edu) 
 * Office Hours: 
 
-**CA:**
-* CA Office Hours: 
+**CA:** Matthew Lombardo (mlombar7 [AT] jhu [dot] edu)
 
 ## Course Syllabus and Homeworks
 * [Course syllabus](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Course-Syllabus) page (includes lecture slides and additional reading material).
