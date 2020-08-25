@@ -7,7 +7,7 @@ This course is adapted from [A Course in Cryptography](https://www.cs.cornell.ed
 * Lectures: 1:30 pm - 2:45 pm, Monday and Wednesday
 * Office Hours: 
 
-**Grading:** 45% Homework, 20% Midterm, 20% Final, 5% Class participation
+**Grading:** 45% Homework, 20% Midterm, 25% Final, 10% Class participation
 
 **Homeworks:** Submit via [Gradescope](https://www.gradescope.com/) (Entry Code: **M5EVWN**)
 
