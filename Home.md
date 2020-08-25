@@ -9,7 +9,7 @@ Some parts of this course are adapted from [A Course in Cryptography](https://ww
 ## Overview:
 **Instructor:** Abhishek Jain (abhishek [AT] cs [dot] jhu [dot] edu )
 * Lectures: 1:30 pm - 2:45 pm, Monday and Wednesday
-* Office Hours: 
+* Office Hours: 11am - 12pm, Tuesday
 
 **Grading:** 45% Homework, 20% Midterm, 25% Final, 10% Class participation
 
