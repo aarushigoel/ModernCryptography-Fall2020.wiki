@@ -1,6 +1,10 @@
 # CS 601.642/442: Modern Cryptography (Fall 2020)
 
-This course is adapted from [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and Abhi Shelat and [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek.
+Modern Cryptography includes seemingly paradoxical notions such as communicating privately without a shared secret, proving things without leaking knowledge, and computing on encrypted data. In this challenging but rewarding course we will start from the basics of private and public key cryptography and go all the way up to advanced notions such as zero-knowledge proofs and secure computation. Time permitting, we also cover emerging topics such as quantum cryptography, differential privacy and secure machine-learning. 
+
+The class will focus on rigorous proofs and require mathematical maturity.
+
+Some parts of this course are adapted from [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and Abhi Shelat and [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek. 
 
 ## Overview:
 **Instructor:** Abhishek Jain (abhishek [AT] cs [dot] jhu [dot] edu )
