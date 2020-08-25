@@ -1,7 +1,7 @@
 # CS 601.642/442: Modern Cryptography (Fall 2020)
 
 ## Overview
-Modern Cryptography includes seemingly paradoxical notions such as communicating privately without a shared secret, proving things without leaking knowledge, and computing on encrypted data. In this challenging but rewarding course we will start from the basics of private and public key cryptography and go all the way up to advanced notions such as zero-knowledge proofs and secure computation. Time permitting, we also cover emerging topics such as quantum cryptography, differential privacy and secure machine-learning. 
+Modern Cryptography includes seemingly paradoxical notions such as communicating privately without a shared secret, proving things without leaking knowledge, and computing on encrypted data. In this challenging but rewarding course we will start from the basics of private and public key cryptography and go all the way up to advanced notions such as zero-knowledge proofs and secure computation. Time permitting, we also cover emerging topics such as quantum cryptography, differential privacy and secure machine learning. 
 
 The class will focus on rigorous proofs and require mathematical maturity. 
 
