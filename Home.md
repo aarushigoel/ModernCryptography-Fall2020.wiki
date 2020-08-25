@@ -15,6 +15,8 @@ Some parts of this course are adapted from [A Course in Cryptography](https://ww
 
 **Homeworks:** Submit via [Gradescope](https://www.gradescope.com/) (Entry Code: **M5EVWN**)
 
+**Discussion Board:** [Piazza](https://piazza.com/class/kea7flnkqsw4uz)
+
 **TA:** Aarushi Goel (agoel10 [AT] jhu [dot] edu) 
 * Office Hours: 
 
