@@ -1,30 +1,100 @@
 The syllabus below is tentative and dates and topics may change. Lecture Slides and additional reading material will be updated here on a regular basis.  
 
-Date | Topic | Lecture Slides | Additional Notes
------------- | ------------- | ------------- | -------------
-Aug 31 | Introduction and a Refresh of Prereqs |  |
-Sep 2 | One-time Pad and Basics of Provable Security I |  |
-Sep 7 | Basics of Provable Security II |  |
-Sep 9 | Computational Security |  | 
-Sep 14 | One-Way Functions I |  | 
-Sep 16 | One-Way Functions II |  | 
-Sep 21 | Hardcore Predicates |  | 
-Sep 23 | Indistinguishability |  | 
-Sep 28 | Pseudorandom Generators I |  |
-Sep 30 | Pseudorandom Generators II and Pseudorandom Functions I |  |  
-Oct 5 | Pseudorandom Functions II |  | 
-Oct 7 | Secret Key Encryption |  | 
-Oct 12 | Public Key Encryption I |  | 
-Oct 14 | Key Exchange and Public Key Encryption II |  | 
-Oct 19 | Midterm/Buffer Class |  | 
-Oct 21 | Midterm/Buffer Class |  | 
-Oct 26 | Authentication I |  | 
-Oct 28 | Authentication II|  | 
-Nov 4 | Zero Knowledge I |  | 
-Nov 9 | Zero Knowledge II |  | 
-Nov 11 | Zero Knowledge III |  | 
-Nov 16 | Secure Computation I |  |
-Nov 16 | Secure Computation II |  |
-Nov 18 | Advanced Class I-Quantum Cryptography |  |
-Nov 30 | Advanced Class II-Differential Privacy |  |
-Dec 2 | Advanced Class III-Secure Machine Learning|  |   
+**Aug 31: Introduction and a Refresh of Prereqs**
+* Lecture Slides 
+* Additional Notes
+
+**Sep 2: One-time Pad and Basics of Provable Security I**
+* Lecture Slides 
+* Additional Notes
+
+**Sep 7: Labor Day (No class)**
+* Lecture Slides 
+* Additional Notes
+
+**Sep 9: Basics of Provable Security II**
+* Lecture Slides 
+* Additional Notes
+
+**Sep 14: Computational Security**
+* Lecture Slides 
+* Additional Notes
+
+**Sep 16: One-Way Functions I**
+* Lecture Slides 
+* Additional Notes
+
+**Sep 21: One-Way Functions II** 
+* Lecture Slides 
+* Additional Notes
+
+**Sep 23: Hardcore Predicates**
+* Lecture Slides 
+* Additional Notes
+
+**Sep 28: Indistinguishability**\
+* Lecture Slides 
+* Additional Notes
+
+**Sep 30: Pseudorandom Generators I**
+* Lecture Slides 
+* Additional Notes
+
+**Oct 5: Pseudorandom Generators II and Pseudorandom Functions I**
+* Lecture Slides 
+* Additional Notes
+
+**Oct 7: Pseudorandom Functions II**
+* Lecture Slides 
+* Additional Notes
+
+**Oct 12: Secret Key Encryption **
+* Lecture Slides 
+* Additional Notes
+
+**Oct 14: Public Key Encryption I**
+* Lecture Slides 
+* Additional Notes
+
+**Oct 19: Key Exchange and Public Key Encryption II**
+* Lecture Slides 
+* Additional Notes
+ 
+**Oct 21: Midterm (No class)**
+
+**Oct 26: Authentication I**
+* Lecture Slides 
+* Additional Notes
+
+**Oct 28: Authentication II**
+* Lecture Slides 
+* Additional Notes
+
+**Nov 4: Zero Knowledge I**
+* Lecture Slides 
+* Additional Notes
+
+**Nov 9: Zero Knowledge II **
+* Lecture Slides 
+* Additional Notes
+
+**Nov 11: Zero Knowledge III **
+* Lecture Slides 
+* Additional Notes
+
+**Nov 16: Secure Computation I**
+* Lecture Slides 
+* Additional Notes
+
+**Nov 18: Secure Computation II **
+* Lecture Slides 
+* Additional Notes
+
+**Nov 30: Advanced Class I-Quantum Cryptography**
+
+**Dec 2: Advanced Class II-Differential Privacy**
+
+**Dec 7: Advanced Class III-Secure Machine Learning**
+
+**Dec 9: Review Class**
+
