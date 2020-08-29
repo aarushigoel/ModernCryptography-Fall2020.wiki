@@ -9,8 +9,6 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Notes
 
 **Sep 7: Labor Day (No class)**
-* Lecture Slides 
-* Additional Notes
 
 **Sep 9: Basics of Provable Security II**
 * Lecture Slides 
@@ -48,7 +46,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Lecture Slides 
 * Additional Notes
 
-**Oct 12: Secret Key Encryption **
+**Oct 12: Secret Key Encryption**
 * Lecture Slides 
 * Additional Notes
 
@@ -70,23 +68,27 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Lecture Slides 
 * Additional Notes
 
-**Nov 4: Zero Knowledge I**
+**Nov 2: Zero Knowledge I**
 * Lecture Slides 
 * Additional Notes
 
-**Nov 9: Zero Knowledge II **
+**Nov 4: Zero Knowledge II**
 * Lecture Slides 
 * Additional Notes
 
-**Nov 11: Zero Knowledge III **
+**Nov 9: Zero Knowledge III**
 * Lecture Slides 
 * Additional Notes
 
-**Nov 16: Secure Computation I**
+**Nov 11: Secure Computation I**
 * Lecture Slides 
 * Additional Notes
 
-**Nov 18: Secure Computation II **
+**Nov 16: Secure Computation II**
+* Lecture Slides 
+* Additional Notes
+
+**Nov 18: CCA Security**
 * Lecture Slides 
 * Additional Notes
 
