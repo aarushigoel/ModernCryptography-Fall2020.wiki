@@ -36,7 +36,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Sep 28: Indistinguishability**
 * Lecture Slides 
 * Additional Notes
-* HW4 released (Due on Oct 4)
+* **HW4 released (Due on Oct 4)**
 
 **Sep 30: Pseudorandom Generators I**
 * Lecture Slides 
