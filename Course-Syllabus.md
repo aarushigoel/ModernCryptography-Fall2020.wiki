@@ -64,6 +64,8 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Notes
  
 **Oct 21: Authentication I**
+* Lecture Slides 
+* Additional Notes
 
 **Oct 26: Authentication II**
 * Lecture Slides 
