@@ -103,11 +103,11 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Lecture Slides 
 * Additional Notes
 
-**Nov 30: Advanced Class I-Quantum Cryptography**
+**Nov 30: Advanced Class I-Differential Privacy**
 
-**Dec 2: Advanced Class II-Differential Privacy**
+**Dec 2: Advanced Class II-Secure Machine Learning**
 
-**Dec 7: Advanced Class III-Secure Machine Learning**
+**Dec 7: Advanced Class III-Quantum Cryptography**
 
 **Dec 9: Review Class**
 
