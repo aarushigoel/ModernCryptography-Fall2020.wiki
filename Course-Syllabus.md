@@ -47,52 +47,52 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Notes
 * **HW5 released (Due on Oct 11)**
 
-**Oct 7: Pseudorandom Functions II**
+**Oct 7: Encryption I**
 * Lecture Slides 
 * Additional Notes
 
-**Oct 12: Secret Key Encryption**
+**Oct 12: Encryption II**
 * Lecture Slides 
 * Additional Notes
 
-**Oct 14: Public Key Encryption I**
+**Oct 14: Review Class**
 * Lecture Slides 
 * Additional Notes
 
-**Oct 19: Key Exchange and Public Key Encryption II**
+**Oct 19: Midterm (No class)**
 * Lecture Slides 
 * Additional Notes
  
-**Oct 21: Midterm (No class)**
+**Oct 21: Authentication I**
 
-**Oct 26: Authentication I**
+**Oct 26: Authentication II**
 * Lecture Slides 
 * Additional Notes
 * **HW6 released (Due on Nov 1)**
 
-**Oct 28: Authentication II**
+**Oct 28: Zero Knowledge I**
 * Lecture Slides 
 * Additional Notes
 
-**Nov 2: Zero Knowledge I**
+**Nov 2: Zero Knowledge II**
 * Lecture Slides 
 * Additional Notes
 * **HW7 released (Due on Nov 8)**
 
-**Nov 4: Zero Knowledge II**
+**Nov 4: Non-Interactive Zero Knowledge**
 * Lecture Slides 
 * Additional Notes
 
-**Nov 9: Zero Knowledge III**
+**Nov 9: Secure Computation I**
 * Lecture Slides 
 * Additional Notes
 * **HW8 released (Due on Nov 15)**
 
-**Nov 11: Secure Computation I**
+**Nov 11: Secure Computation II**
 * Lecture Slides 
 * Additional Notes
 
-**Nov 16: Secure Computation II**
+**Nov 16: Secure Computation III**
 * Lecture Slides 
 * Additional Notes
 * **HW9 released (Due on Nov 22)**
