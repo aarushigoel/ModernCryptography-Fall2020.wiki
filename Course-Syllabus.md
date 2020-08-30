@@ -29,20 +29,20 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Notes
 * **HW3 released (Due on Sep 27)**
 
-**Sep 23: Hardcore Predicates**
+**Sep 23: Hardcore Predicates and Indistinguishability**
 * Lecture Slides 
 * Additional Notes
 
-**Sep 28: Indistinguishability**
+**Sep 28: Pseudorandomness I**
 * Lecture Slides 
 * Additional Notes
 * **HW4 released (Due on Oct 4)**
 
-**Sep 30: Pseudorandom Generators I**
+**Sep 30: Pseudorandomness II**
 * Lecture Slides 
 * Additional Notes
 
-**Oct 5: Pseudorandom Generators II and Pseudorandom Functions I**
+**Oct 5: Key Exchange**
 * Lecture Slides 
 * Additional Notes
 * **HW5 released (Due on Oct 11)**
