@@ -24,7 +24,7 @@ The class will focus on rigorous proofs and require mathematical maturity.
 ## Text
 There is no required textbook; the course material will consist of lecture slides. See also scribes from a previous version of this course as well as other resources below.
 
-* [Scribes](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/notes.pdf). The current version of the course has slightly changed since these notes were last scribed.
+* [Scribes](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/notes.pdf). (The current version of the course has slightly changed since these notes were last scribed.)
 * Useful [Resources](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Other-Resources).
 
 Some parts of this course are adapted from [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and Abhi Shelat and [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek. 
