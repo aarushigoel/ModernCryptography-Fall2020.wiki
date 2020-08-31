@@ -27,7 +27,7 @@ There is no required textbook; the course material will consist of lecture slide
 * [Scribes](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/notes.pdf). (Slightly outdated as the current version of the course has undergone some changes. Much of the core material remains the same.)
 * Useful [Resources](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Other-Resources).
 
-Some parts of this course are adapted from [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and Abhi Shelat and [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek. 
+Some parts of this course are adapted from [The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/) by Mike Rosulek and [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) by Rafael Pass and abhi Shelat. 
 
 ## Course Syllabus and Homeworks
 * [Course syllabus](https://github.com/aarushigoel/ModernCryptography-Fall2020/wiki/Course-Syllabus) page (includes lecture slides and additional reading material).
