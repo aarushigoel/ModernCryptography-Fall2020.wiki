@@ -2,7 +2,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Aug 31: Introduction and a Refresh of Prereqs**
 * Lecture Slides 
-* Additional Notes
+* Required reading: [Chapter 0 from The Joy of Cryptography](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap0.pdf)
 
 **Sep 2: One-time Pad and Basics of Provable Security I**
 * Lecture Slides 
