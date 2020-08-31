@@ -21,7 +21,7 @@ All homeworks will be uploaded here on the respective release dates and must be 
 * Due Date: October 11; 2020
 
 **Midterm**
-* Due on October 21; 2020
+* TBA
 
 **Homework 6**
 * Release Date: October 26; 2020
