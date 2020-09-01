@@ -24,7 +24,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Lecture Slides 
 * Additional Notes
 
-**Sep 21: One-Way Functions I ** 
+**Sep 21: One-Way Functions I** 
 * Lecture Slides 
 * Additional Notes
 * **HW3 released (Due on Sep 27)**
