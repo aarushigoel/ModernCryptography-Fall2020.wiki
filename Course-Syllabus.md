@@ -20,25 +20,25 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Notes
 * **HW2 released (Due on Sep 20)**
 
-**Sep 16: One-Way Functions I**
+**Sep 16: Pseudorandomness I**
 * Lecture Slides 
 * Additional Notes
 
-**Sep 21: One-Way Functions II** 
+**Sep 21: One-Way Functions I ** 
 * Lecture Slides 
 * Additional Notes
 * **HW3 released (Due on Sep 27)**
 
-**Sep 23: Hardcore Predicates and Indistinguishability**
+**Sep 23: One-Way Functions II**
 * Lecture Slides 
 * Additional Notes
 
-**Sep 28: Pseudorandomness I**
+**Sep 28: Pseudorandomness II**
 * Lecture Slides 
 * Additional Notes
 * **HW4 released (Due on Oct 4)**
 
-**Sep 30: Pseudorandomness II**
+**Sep 30: Pseudorandomness III**
 * Lecture Slides 
 * Additional Notes
 
