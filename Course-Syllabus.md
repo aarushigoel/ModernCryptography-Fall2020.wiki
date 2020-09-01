@@ -85,21 +85,21 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Lecture Slides 
 * Additional Notes
 
-**Nov 9: Secure Computation I**
+**Nov 9: CCA Security**
 * Lecture Slides 
 * Additional Notes
 * **HW8 released (Due on Nov 15)**
 
-**Nov 11: Secure Computation II**
+**Nov 11: Secure Computation I**
 * Lecture Slides 
 * Additional Notes
 
-**Nov 16: Secure Computation III**
+**Nov 16: Secure Computation II**
 * Lecture Slides 
 * Additional Notes
 * **HW9 released (Due on Nov 22)**
 
-**Nov 18: CCA Security**
+**Nov 18: Secure Computation III**
 * Lecture Slides 
 * Additional Notes
 
