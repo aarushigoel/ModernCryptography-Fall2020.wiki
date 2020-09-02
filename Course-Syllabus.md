@@ -1,4 +1,4 @@
-The syllabus below is tentative and dates and topics may change. Lecture Slides and additional reading material will be updated here on a regular basis.  
+The syllabus below is tentative and dates and topics may change. Lecture Slides and additional reading material will be updated here on a regular basis. Video Recordings of all lectures can be found [here](https://jh.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=0b352a76-2477-45fd-8d53-ac25001db6df).
 
 **Aug 31: Introduction**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/L00.pdf) 
