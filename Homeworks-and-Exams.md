@@ -1,6 +1,6 @@
 All homeworks will be uploaded here on the respective release dates and must be submitted via [Gradescope](https://www.gradescope.com/) by the due date.
 
-**Homework 1**
+[Homework 1](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Homeworks/HW1.pdf)
 * Release Date: September 7; 2020
 * Due Date: September 13; 2020
 
