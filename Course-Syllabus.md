@@ -5,7 +5,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Required reading: Chapter [0](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap0.pdf) from The Joy of Cryptography
 
 **Sep 2: One-time Pad and Basics of Provable Security I**
-* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/L01.pdf) 
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L01.pdf) 
 * Additional reading: Chapter [1](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap1.pdf) and [2](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap2.pdf) from The Joy of Cryptography.
 
 **Sep 7: Labor Day (No class)**
