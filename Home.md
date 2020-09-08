@@ -7,8 +7,8 @@ The class will focus on rigorous proofs and require mathematical maturity.
 
 ## Administrative
 **Instructor:** Abhishek Jain (abhishek [AT] cs [dot] jhu [dot] edu)
-* Lectures: 1:30 pm - 2:45 pm, Monday and Wednesday
-* Office Hours: 9:30am - 10:30am, Tuesday
+* Lectures: 1:30 pm - 2:45 pm ET, Monday and Wednesday
+* Office Hours: 9:30am - 10:30am ET, Tuesday (exception: Sep 8 office hours will be held on Sep 10, same time)
 
 **Grading:** 45% Homework, 20% Midterm, 25% Final, 10% Class participation
 
@@ -17,7 +17,7 @@ The class will focus on rigorous proofs and require mathematical maturity.
 **Discussion Board:** [Piazza](https://piazza.com/class/kea7flnkqsw4uz)
 
 **TA:** Aarushi Goel (agoel10 [AT] jhu [dot] edu) 
-* Office Hours: 4pm - 5pm, Thursday
+* Office Hours: 4pm - 5pm ET, Thursday
 
 **CA:** Matthew Lombardo (mlombar7 [AT] jhu [dot] edu)
 
