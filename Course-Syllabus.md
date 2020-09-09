@@ -12,7 +12,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * **HW1 released (Due on Sep 13)**
 
 **Sep 9: Basics of Provable Security II**
-* Lecture Slides 
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L02.pdf) 
 * Additional Notes
 
 **Sep 14: Computational Security**
