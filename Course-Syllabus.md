@@ -13,11 +13,12 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Sep 9: Basics of Provable Security II**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L02.pdf) 
-* Additional Notes
+* Additional reading: Chapter [2](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap2.pdf) from The Joy of Cryptography.
 
-**Sep 14: Computational Security**
+**Sep 14: Computational Security and Pseudorandomness I**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L03.pdf) 
-* Additional Notes
+* Additional reading: Chapter [4](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap4.pdf) and [5](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap5.pdf) from The Joy of Cryptography.
+
 * **HW2 released (Due on Sep 20)**
 
 **Sep 16: Pseudorandomness I**
