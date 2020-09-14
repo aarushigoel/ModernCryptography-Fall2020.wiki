@@ -16,7 +16,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Notes
 
 **Sep 14: Computational Security**
-* Lecture Slides 
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L03.pdf) 
 * Additional Notes
 * **HW2 released (Due on Sep 20)**
 
