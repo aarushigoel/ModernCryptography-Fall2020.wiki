@@ -30,7 +30,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * **HW3 released (Due on Sep 27)**
 
 **Sep 23: One-Way Functions II**
-* Lecture Slides 
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L05.pdf)  
 * Additional Notes
 
 **Sep 28: Pseudorandomness II**
