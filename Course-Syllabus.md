@@ -33,7 +33,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L06.pdf)  
 * Additional Notes
 
-**Sep 28: Pseudorandomness II**
+**Sep 28: Hard Core Predicate**
 * Lecture Slides 
 * Additional Notes
 * **HW4 released (Due on Oct 4)**
