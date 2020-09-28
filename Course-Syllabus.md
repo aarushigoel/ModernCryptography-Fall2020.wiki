@@ -38,7 +38,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Notes
 * **HW4 released (Due on Oct 4)**
 
-**Sep 30: Pseudorandomness III**
+**Sep 30: Pseudorandomness IV**
 * Lecture Slides 
 * Additional Notes
 
