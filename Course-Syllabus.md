@@ -42,8 +42,8 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L08.pdf)  
 * Additional Notes
 
-**Oct 5: Key Exchange**
-* Lecture Slides 
+**Oct 5: Pseudorandomness V and Key Exchange**
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L09.pdf)  
 * Additional Notes
 * **HW5 released (Due on Oct 11)**
 
