@@ -48,7 +48,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * **HW5 released (Due on Oct 11)**
 
 **Oct 7: Encryption I**
-* Lecture Slides 
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L10.pdf)  
 * Additional Notes
 
 **Oct 12: Encryption II**
