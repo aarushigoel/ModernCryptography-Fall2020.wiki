@@ -36,7 +36,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Sep 28: Hard Core Predicates**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L07.pdf)  
 * Additional Reading: Goldreich-Levin Theorem - Chapter [3.4](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) and Levin's Universal OWFs - Chapter [2.13](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf)
-* **HW4 released (Due on Oct 4)**
+* **HW4 released (Due on Oct 9)**
 
 **Sep 30: Pseudorandomness IV**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L08.pdf)  
