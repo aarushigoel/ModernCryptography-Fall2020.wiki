@@ -16,26 +16,23 @@ All homeworks will be uploaded here on the respective release dates and must be 
 * Release Date: September 28; 2020
 * Due Date: October 9; 2020
 
-**Homework 5**
-* Release Date: October 5; 2020
-* Due Date: October 11; 2020
-
 **Midterm**
-* TBA
+* Release Date: October 19; 2020
+* Due Date: October 20; 2020
 
-**Homework 6**
+**Homework 5**
 * Release Date: October 26; 2020
 * Due Date: November 1; 2020
 
-**Homework 7**
+**Homework 6**
 * Release Date: November 2; 2020
 * Due Date: November 8; 2020
 
-**Homework 8**
+**Homework 7**
 * Release Date: November 9; 2020
 * Due Date: November 15; 2020
 
-**Homework 9**
+**Homework 8**
 * Release Date: November 16; 2020
 * Due Date: November 22; 2020
 
