@@ -53,7 +53,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Oct 12: Encryption II**
 * Lecture Slides 
-* Additional Notes
+* Additional Notes: [El Gamal Encryption](https://lucatrevisan.wordpress.com/2009/04/08/cs276-lecture-17-el-gamal/)
 
 **Oct 14: Review Class**
 * Lecture Slides 
