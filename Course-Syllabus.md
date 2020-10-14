@@ -22,25 +22,25 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Sep 16: Pseudorandomness II**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L04.pdf)  
-* Additional Notes
+* Additional Reading: Chapter [5](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap5.pdf) from The Joy of Cryptography and Notes by Yehuda Lindell - Chapter [4](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 
 **Sep 21: Pseudorandomness III and One-Way Functions I** 
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L05.pdf)  
-* Additional Notes
+* Additional Reading: Chapter [2](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.140.9755&rep=rep1&type=pdf) from Lecture Notes by Goldwasser and Bellare.
 * **HW3 released (Due on Sep 27)**
 
 **Sep 23: One-Way Functions II**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L06.pdf)  
-* Additional Notes
+* Additional Reading: Hardness Amplification - Chapter [2.4](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf)
 
 **Sep 28: Hard Core Predicates**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L07.pdf)  
-* Additional Notes
+* Additional Reading: Goldreich-Levin Theorem - Chapter [3.4](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf) and Levin's Universal OWFs - Chapter [2.13](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf)
 * **HW4 released (Due on Oct 4)**
 
 **Sep 30: Pseudorandomness IV**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L08.pdf)  
-* Additional Notes
+* Additional Reading: Chapter [6](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap6.pdf) from The Joy of Cryptography and Notes by Yehuda Lindell - Chapter [5.1,5.2](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 
 **Oct 5: Pseudorandomness V and Key Exchange**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L09.pdf)  
