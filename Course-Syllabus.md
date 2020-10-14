@@ -22,7 +22,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Sep 16: Pseudorandomness II**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L04.pdf)  
-* Additional Reading: Chapter [5](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap5.pdf) from The Joy of Cryptography and Notes by Yehuda Lindell - Chapter [4](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
+* Additional Reading: Chapter [5](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap5.pdf) from The Joy of Cryptography and Chapter [4](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) from Notes by Yehuda Lindell
 
 **Sep 21: Pseudorandomness III and One-Way Functions I** 
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L05.pdf)  
@@ -40,7 +40,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Sep 30: Pseudorandomness IV**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L08.pdf)  
-* Additional Reading: Chapter [6](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap6.pdf) from The Joy of Cryptography and Notes by Yehuda Lindell - Chapter [5.1,5.2](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
+* Additional Reading: Chapter [6](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap6.pdf) from The Joy of Cryptography and Chapter [5.1,5.2](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)from Notes by Yehuda Lindell
 
 **Oct 5: Pseudorandomness V and Key Exchange**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L09.pdf)  
@@ -49,7 +49,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Oct 7: Encryption I**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L10.pdf)  
-* Additional Reading: Notes by Yehuda Lindell - Chapter [9,10.1](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) and Chapter [7](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap7.pdf) and Chapter [15](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap15.pdf) from The Joy of Cryptography
+* Additional Reading: Chapter [9,10.1](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) from Notes by Yehuda Lindell and Chapter [7](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap7.pdf) and Chapter [15](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap15.pdf) from The Joy of Cryptography
 
 **Oct 12: Encryption II**
 * Lecture Slides 
