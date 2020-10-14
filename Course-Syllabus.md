@@ -45,7 +45,6 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Oct 5: Pseudorandomness V and Key Exchange**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L09.pdf)  
 * Additional Reading: Chapter [14](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap14.pdf) from The Joy of Cryptography
-* **HW5 released (Due on Oct 11)**
 
 **Oct 7: Encryption I**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L10.pdf)  
@@ -53,7 +52,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Oct 12: Encryption II**
 * Lecture Slides 
-* Additional Notes: [El Gamal Encryption](https://lucatrevisan.wordpress.com/2009/04/08/cs276-lecture-17-el-gamal/)
+* Additional Reading: [El Gamal Encryption](https://lucatrevisan.wordpress.com/2009/04/08/cs276-lecture-17-el-gamal/)
 
 **Oct 14: Review Class**
 * Lecture Slides 
@@ -70,7 +69,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Oct 26: Authentication II**
 * Lecture Slides 
 * Additional Notes
-* **HW6 released (Due on Nov 1)**
+* **HW5 released (Due on Nov 1)**
 
 **Oct 28: Zero Knowledge I**
 * Lecture Slides 
@@ -79,7 +78,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Nov 2: Zero Knowledge II**
 * Lecture Slides 
 * Additional Notes
-* **HW7 released (Due on Nov 8)**
+* **HW6 released (Due on Nov 8)**
 
 **Nov 4: Non-Interactive Zero Knowledge**
 * Lecture Slides 
@@ -88,7 +87,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Nov 9: CCA Security**
 * Lecture Slides 
 * Additional Notes
-* **HW8 released (Due on Nov 15)**
+* **HW7 released (Due on Nov 15)**
 
 **Nov 11: Secure Computation I**
 * Lecture Slides 
@@ -97,7 +96,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Nov 16: Secure Computation II**
 * Lecture Slides 
 * Additional Notes
-* **HW9 released (Due on Nov 22)**
+* **HW8 released (Due on Nov 22)**
 
 **Nov 18: Secure Computation III**
 * Lecture Slides 
