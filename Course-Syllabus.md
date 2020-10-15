@@ -51,7 +51,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Reading: Chapter [9, 10.1](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf) from Notes by Yehuda Lindell and Chapter [7](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap7.pdf) and Chapter [15](http://web.engr.oregonstate.edu/~rosulekm/crypto/chap15.pdf) from The Joy of Cryptography
 
 **Oct 12: Encryption II**
-* Lecture Slides 
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L11.pdf) 
 * Additional Reading: [El Gamal Encryption](https://lucatrevisan.wordpress.com/2009/04/08/cs276-lecture-17-el-gamal/)
 
 **Oct 14: Review Class**
