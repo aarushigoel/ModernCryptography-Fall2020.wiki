@@ -16,7 +16,7 @@ All homeworks will be uploaded here on the respective release dates and must be 
 * Release Date: September 28; 2020
 * Due Date: October 9; 2020
 
-**Midterm**
+[Midterm](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Homeworks/Midterm.pdf) 
 * Release Date: October 19; 2020
 * Due Date: October 20; 2020
 
