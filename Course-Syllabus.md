@@ -55,16 +55,12 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Reading: [El Gamal Encryption](https://lucatrevisan.wordpress.com/2009/04/08/cs276-lecture-17-el-gamal/)
 
 **Oct 14: Review Class**
-* Lecture Slides 
-* Additional Notes
 
 **Oct 19: Midterm (No class)**
-* Lecture Slides 
-* Additional Notes
  
 **Oct 21: Authentication I**
-* Lecture Slides 
-* Additional Notes
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L12.pdf) 
+* Additional Reading: Notes by Yehuda Lindell- [Chapter 11, 12](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 
 **Oct 26: Authentication II**
 * Lecture Slides 
