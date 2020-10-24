@@ -60,7 +60,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
  
 **Oct 21: Authentication I**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L12.pdf) 
-* Additional Reading: Notes by Yehuda Lindell- [Chapter 11, 12](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
+* Additional Reading: Notes by Yehuda Lindell- Chapter [11, 12](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 
 **Oct 26: Authentication II**
 * Lecture Slides 
