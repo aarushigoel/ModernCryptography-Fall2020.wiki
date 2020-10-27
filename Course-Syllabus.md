@@ -63,8 +63,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Reading: Notes by Yehuda Lindell- Chapter [11, 12](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 
 **Oct 26: Authentication II**
-* Lecture Slides 
-* Additional Notes
+* Reading: [Number-theoretic Hash Functions](https://www.cs.cornell.edu/courses/cs6830/2009fa/scribes/lecture21.pdf), [Random Oracles and Full Domain Hash](https://www.cs.bu.edu/~reyzin/teaching/f04cs538/oldnotes/notes19-20.pdf)
 * **HW5 released (Due on Nov 1)**
 
 **Oct 28: Zero Knowledge I**
