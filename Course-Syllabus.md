@@ -71,8 +71,8 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Reading: Notes by Yehuda Lindell-[Chapters 5.3, 6](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf), Physical ZK-[ZK Proofs for Nuclear Warhead Verification](http://www.boazbarak.org/Papers/nuclear-zk.ppsx), Mike Rosulek- [ZK Proofs for Sudoku and Where's Waldo](http://web.engr.oregonstate.edu/~rosulekm/pubs/zk-waldo-talk.pdf)
 
 **Nov 2: Zero Knowledge II**
-* Lecture Slides 
-* Additional Notes
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L15.pdf) 
+* Additional Reading: Notes by Yehuda Lindell-[Chapters 7](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf), Oded Goldreich- [ZK twenty years after its invention](http://www.wisdom.weizmann.ac.il/~oded/PS/zk-tut02v4.ps) and Boaz Barak- [How to do Non-Black-Box Simulation](http://www.boazbarak.org/Papers/nonbb.pdf)
 * **HW6 released (Due on Nov 8)**
 
 **Nov 4: Non-Interactive Zero Knowledge**
