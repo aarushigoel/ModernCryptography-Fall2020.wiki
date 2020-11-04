@@ -73,29 +73,29 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Nov 2: Zero Knowledge II**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L15.pdf) 
 * Additional Reading: Notes by Yehuda Lindell-[Chapters 7](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf), Oded Goldreich- [ZK twenty years after its invention](http://www.wisdom.weizmann.ac.il/~oded/PS/zk-tut02v4.ps) and Boaz Barak- [How to do Non-Black-Box Simulation](http://www.boazbarak.org/Papers/nonbb.pdf)
-* **HW6 released (Due on Nov 8)**
 
 **Nov 4: Non-Interactive Zero Knowledge**
 * Lecture Slides 
 * Additional Notes
+* **HW6 released (Due on Nov 11)**
 
 **Nov 9: CCA Security**
 * Lecture Slides 
 * Additional Notes
-* **HW7 released (Due on Nov 15)**
 
 **Nov 11: Secure Computation I**
 * Lecture Slides 
 * Additional Notes
+* **HW7 released (Due on Nov 18)**
 
 **Nov 16: Secure Computation II**
 * Lecture Slides 
 * Additional Notes
-* **HW8 released (Due on Nov 22)**
 
 **Nov 18: Secure Computation III**
 * Lecture Slides 
 * Additional Notes
+* **HW8 released (Due on Nov 25)**
 
 **Nov 30: Advanced Class I-Differential Privacy**
 
