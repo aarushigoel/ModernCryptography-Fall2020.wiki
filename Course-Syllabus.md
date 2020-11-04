@@ -75,8 +75,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Reading: Notes by Yehuda Lindell-[Chapters 7](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf), Oded Goldreich- [ZK twenty years after its invention](http://www.wisdom.weizmann.ac.il/~oded/PS/zk-tut02v4.ps) and Boaz Barak- [How to do Non-Black-Box Simulation](http://www.boazbarak.org/Papers/nonbb.pdf)
 
 **Nov 4: Non-Interactive Zero Knowledge**
-* Lecture Slides 
-* Additional Notes
+* Reading: [Notes on Fiat Shamir](https://www.cs.jhu.edu/~susan/600.641/scribes/lecture11.pdf) by Susan Hohenberger
 * **HW6 released (Due on Nov 11)**
 
 **Nov 9: CCA Security**
