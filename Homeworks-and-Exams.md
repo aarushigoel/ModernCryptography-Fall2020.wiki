@@ -24,7 +24,7 @@ All homeworks will be uploaded here on the respective release dates and must be 
 * Release Date: October 26; 2020
 * Due Date: November 1; 2020
 
-**Homework 6**
+[Homework 6](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Homeworks/HW6.pdf) 
 * Release Date: November 4; 2020
 * Due Date: November 11; 2020
 
