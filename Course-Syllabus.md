@@ -79,7 +79,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * **HW6 released (Due on Nov 11)**
 
 **Nov 9: CCA Security**
-* Lecture Slides 
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L17.pdf) 
 * Additional Notes
 
 **Nov 11: Secure Computation I**
