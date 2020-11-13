@@ -100,7 +100,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 
 **Dec 2: Advanced Class II-Quantum Cryptography**
 
-**Dec 2: Advanced Class III-TBD**
+**Dec 2: Advanced Class III-Computing on Encrypted Data**
 
 **Dec 9: Review Class**
 
