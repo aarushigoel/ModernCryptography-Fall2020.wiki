@@ -83,8 +83,8 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Notes
 
 **Nov 11: Secure Computation I**
-* Lecture Slides 
-* Additional Notes
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L18.pdf) 
+* Additional Reading: Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 * **HW7 released (Due on Nov 18)**
 
 **Nov 16: Secure Computation II**
