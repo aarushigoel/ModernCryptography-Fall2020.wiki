@@ -17,7 +17,7 @@ The class will focus on rigorous proofs and require mathematical maturity.
 **Discussion Board:** [Piazza](https://piazza.com/class/kea7flnkqsw4uz)
 
 **TA:** Aarushi Goel (agoel10 [AT] jhu [dot] edu) 
-* Office Hours: 4pm - 5pm ET, Thursday
+* Office Hours: 5pm - 6pm ET, Monday
 
 **CA:** Matthew Lombardo (mlombar7 [AT] jhu [dot] edu)
 
