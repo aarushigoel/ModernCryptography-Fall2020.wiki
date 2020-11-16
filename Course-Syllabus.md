@@ -88,8 +88,8 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * **HW7 released (Due on Nov 18)**
 
 **Nov 16: Secure Computation II**
-* Lecture Slides 
-* Additional Notes
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L19.pdf) 
+* Additional Reading: Yao's Protocol with Proof - [Lindell-Pinkas](https://eprint.iacr.org/2004/175.pdf)
 
 **Nov 18: Secure Computation III**
 * Lecture Slides 
