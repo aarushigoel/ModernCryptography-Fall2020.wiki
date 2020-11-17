@@ -34,7 +34,11 @@ All homeworks will be uploaded here on the respective release dates and must be 
 
 **Homework 8**
 * Release Date: November 18; 2020
-* Due Date: November 25; 2020
+* Due Date: December 1; 2020
+
+**Makeup Homework**
+* Release Date: December 2; 2020
+* Due Date: December 9; 2020
 
 **Final**
 * TBA
