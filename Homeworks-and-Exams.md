@@ -32,7 +32,7 @@ All homeworks will be uploaded here on the respective release dates and must be 
 * Release Date: November 11; 2020
 * Due Date: November 18; 2020
 
-**Homework 8**
+[Homework 8](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Homeworks/HW8.pdf) 
 * Release Date: November 18; 2020
 * Due Date: December 1; 2020
 
