@@ -91,9 +91,9 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L19.pdf) 
 * Additional Reading: Yao's Protocol with Proof - [Lindell-Pinkas](https://eprint.iacr.org/2004/175.pdf)
 
-**Nov 18: Secure Computation III**
-* Lecture Slides 
-* Additional Notes
+**Nov 11: Secure Computation III**
+* [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L20.pdf) 
+* Additional Reading: Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 * **HW8 released (Due on Nov 25)**
 
 **Nov 30: Advanced Class I-Differential Privacy**
