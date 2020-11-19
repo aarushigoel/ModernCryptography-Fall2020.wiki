@@ -99,6 +99,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Nov 30: Advanced Class I-Differential Privacy**
 
 **Dec 2: Advanced Class II-Quantum Cryptography**
+** **Makeup HW released (Due on Dec 9)**
 
 **Dec 2: Advanced Class III-Computing on Encrypted Data**
 
