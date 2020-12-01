@@ -94,7 +94,7 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Nov 11: Secure Computation III**
 * [Lecture Slides](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Lecture%20Slides/L20.pdf) 
 * Additional Reading: [Threshold Secret Sharing](https://people.eecs.berkeley.edu/~daw/teaching/cs276-s04/22.pdf), Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
-* **HW8 released (Due on Nov 25)**
+* **HW8 released (Due on Dec 2)**
 
 **Nov 30: Advanced Class I-Differential Privacy**
 
