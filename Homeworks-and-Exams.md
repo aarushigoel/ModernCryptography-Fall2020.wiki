@@ -34,7 +34,7 @@ All homeworks will be uploaded here on the respective release dates and must be 
 
 [Homework 8](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Homeworks/HW8.pdf) 
 * Release Date: November 18; 2020
-* Due Date: December 1; 2020
+* Due Date: December 2; 2020
 
 **Makeup Homework**
 * Release Date: December 2; 2020
