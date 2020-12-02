@@ -36,7 +36,7 @@ All homeworks will be uploaded here on the respective release dates and must be 
 * Release Date: November 18; 2020
 * Due Date: December 2; 2020
 
-**[Bonus Homework](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Homeworks/Bonus%20HW.pdf)**
+[Bonus Homework](https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Homeworks/Bonus%20HW.pdf)
 * Release Date: December 2; 2020
 * Due Date: December 9; 2020
 
