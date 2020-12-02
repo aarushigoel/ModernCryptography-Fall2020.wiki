@@ -96,9 +96,9 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 * Additional Reading: [Threshold Secret Sharing](https://people.eecs.berkeley.edu/~daw/teaching/cs276-s04/22.pdf), Notes by Yehuda Lindell-[Chapters 13](http://u.cs.biu.ac.il/~lindell/89-856/complete-89-856.pdf)
 * **HW8 released (Due on Dec 2)**
 
-**Nov 30: Advanced Class I-Differential Privacy**
+**Nov 30: Advanced Class I-Differential Privacy (Guest Lecture by Jalaj Upadhyay)**
 
-**Dec 2: Advanced Class II-Quantum Cryptography**
+**Dec 2: Advanced Class II-Quantum Cryptography (Guest Lecture by Prabhanjan Ananth)**
 * **Makeup HW released (Due on Dec 9)**
 
 **Dec 2: Advanced Class III-Computing on Encrypted Data**
