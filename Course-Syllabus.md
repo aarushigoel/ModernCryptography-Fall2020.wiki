@@ -101,7 +101,5 @@ The syllabus below is tentative and dates and topics may change. Lecture Slides 
 **Dec 2: Advanced Class II-Quantum Cryptography (Guest Lecture by Prabhanjan Ananth)**
 * **Makeup HW released (Due on Dec 9)**
 
-**Dec 7: Advanced Class III-Computing on Encrypted Data**
-
-**Dec 9: Review Class**
+**Dec 7: Review Class**
 
