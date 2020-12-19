@@ -40,5 +40,6 @@ All homeworks will be uploaded here on the respective release dates and must be 
 * Release Date: December 2; 2020
 * Due Date: December 9; 2020
 
-**Final**
-* TBA
+Final(https://github.com/aarushigoel/ModernCryptography-Fall2020/blob/master/Homeworks/Final%20Exam.pdf)
+* Release Date: December 19; 2020
+* Due Date: December 22; 2020
